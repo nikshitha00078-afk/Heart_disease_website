@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HeartAI | Heart Disease Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="home-page">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-heart">♥</span>
+            Heart<span>AI</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/" class="active">Home</a>
+
+            <a href="/prediction">
+                Prediction
+            </a>
+
+            <a href="/methodology">
+                Methodology
+            </a>
+
+            <a href="/about">
+                About
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <!-- Background particles -->
+
+        <div class="particles">
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+
+        <!-- Left side -->
+
+        <div class="hero-content">
+
+            <div class="ai-badge">
+                <span class="pulse-dot"></span>
+                AI-POWERED HEALTHCARE
+            </div>
+
+
+            <h1>
+                Heart Disease
+                <strong>Prediction</strong>
+            </h1>
+
+
+            <p>
+                An intelligent machine learning system designed
+                to analyze health-related information and predict
+                the possibility of heart disease.
+            </p>
+
+
+            <a href="/prediction" class="main-button">
+
+                Start Prediction
+
+                <span>→</span>
+
+            </a>
+
+        </div>
+
+
+        <!-- ================= HEART AREA ================= -->
+
+        <div class="heart-scene">
+
+
+            <!-- Glow behind heart -->
+
+            <div class="heart-glow"></div>
+
+
+            <!-- Orbit rings -->
+
+            <div class="orbit orbit-one"></div>
+
+            <div class="orbit orbit-two"></div>
+
+            <div class="orbit orbit-three"></div>
+
+
+            <!-- Rotating particles -->
+
+            <div class="orbit-dot dot-one"></div>
+            <div class="orbit-dot dot-two"></div>
+            <div class="orbit-dot dot-three"></div>
+
+
+            <!-- ECG -->
+
+            <div class="ecg">
+
+                <span>
+                    ─────╱╲────╱╲╱╲─────
+                </span>
+
+            </div>
+
+
+            <!-- Heart -->
+
+            <div class="heart-wrapper">
+
+                <div class="heart-symbol">
+                    ♥
+                </div>
+
+            </div>
+
+
+            <!-- AI Analysis floating card -->
+
+            <div class="floating-card analysis-card">
+
+                <div class="card-icon">
+                    ♥
+                </div>
+
+                <div>
+                    <small>AI Analysis</small>
+                    <strong>+ Better Care</strong>
+                </div>
+
+            </div>
+
+
+            <!-- Healthy Heart floating card -->
+
+            <div class="floating-card healthy-card">
+
+                <div class="card-icon">
+                    ♡
+                </div>
+
+                <div>
+                    <small>Healthy Heart</small>
+                    <strong>Better Tomorrow</strong>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- Bottom wave -->
+
+        <div class="hero-wave"></div>
+
+    </section>
+
+
+    <!-- ================= WHY IT MATTERS ================= -->
+
+    <section class="why-section">
+
+        <div class="section-badge">
+            WHY IT MATTERS
+        </div>
+
+
+        <h2>
+            Know Your Heart Health
+        </h2>
+
+
+        <p>
+            Early awareness can help people understand their
+            health risks and take appropriate steps toward
+            better heart health.
+        </p>
+
+
+        <div class="feature-cards">
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ♥
+                </div>
+
+                <h3>
+                    Heart Monitoring
+                </h3>
+
+                <p>
+                    Analyze important health-related parameters.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    AI
+                </div>
+
+                <h3>
+                    AI Analysis
+                </h3>
+
+                <p>
+                    Use machine learning to generate a prediction.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ✓
+                </div>
+
+                <h3>
+                    Early Awareness
+                </h3>
+
+                <p>
+                    Understand potential heart disease risk.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    ⚕
+                </div>
+
+                <h3>
+                    Health Awareness
+                </h3>
+
+                <p>
+                    Encourage responsible health monitoring.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div>
+
+            <strong>
+                ♥ HeartAI
+            </strong>
+
+            <span>
+                • Heart Disease Prediction Project
+            </span>
+
+        </div>
+
+        <p>
+            For educational and research purposes only.
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>

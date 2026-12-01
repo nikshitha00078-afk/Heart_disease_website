@@ -1,0 +1,3167 @@
+/* ================================
+   BASIC SETTINGS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f9fc;
+    color: #18212f;
+    line-height: 1.6;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 7%;
+
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid #e5e9f0;
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e63946;
+}
+
+.logo span {
+    display: inline-block;
+    margin-right: 6px;
+
+    animation: heartbeat 1.4s infinite;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #263238;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e63946;
+}
+
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 120px 8% 70px;
+
+    background:
+        radial-gradient(circle at 85% 45%, #ffe7ea, transparent 30%),
+        linear-gradient(135deg, #ffffff, #f4f7fb);
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.small-title {
+    color: #e63946;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #e63946;
+}
+
+.hero p {
+    max-width: 600px;
+
+    font-size: 18px;
+    color: #657080;
+
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+
+    padding: 15px 28px;
+
+    background: #e63946;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    box-shadow: 0 12px 30px rgba(230, 57, 70, 0.25);
+
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 35px rgba(230, 57, 70, 0.35);
+}
+
+
+/* ================================
+   ANIMATED HEART
+================================ */
+
+.heart-area {
+    width: 40%;
+    height: 430px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.big-heart {
+    font-size: 210px;
+    color: #e63946;
+
+    position: relative;
+    z-index: 3;
+
+    animation: heartbeat 1.2s infinite;
+
+    text-shadow:
+        0 0 20px rgba(230, 57, 70, 0.25),
+        0 0 60px rgba(230, 57, 70, 0.15);
+}
+
+.heart-circle {
+    position: absolute;
+
+    width: 230px;
+    height: 230px;
+
+    border: 2px solid rgba(230, 57, 70, 0.2);
+    border-radius: 50%;
+
+    animation: pulseCircle 3s infinite;
+}
+
+.circle-two {
+    animation-delay: 1.5s;
+}
+
+
+/* ================================
+   ECG
+================================ */
+
+.ecg-container {
+    width: 100%;
+    height: 70px;
+
+    overflow: hidden;
+
+    background: #111827;
+
+    position: relative;
+}
+
+.ecg-line {
+    position: absolute;
+
+    top: 50%;
+    left: 0;
+
+    width: 200%;
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 0%,
+            transparent 8%,
+            #e63946 8%,
+            #e63946 9%,
+            transparent 9%,
+            transparent 13%,
+            #e63946 13%,
+            #e63946 14%,
+            transparent 14%,
+            transparent 20%,
+            #e63946 20%,
+            #e63946 21%,
+            transparent 21%
+        );
+
+    animation: ecgMove 2s linear infinite;
+}
+
+
+/* ================================
+   GENERAL SECTIONS
+================================ */
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    max-width: 750px;
+
+    margin: 0 auto 55px;
+}
+
+.section-number {
+    color: #e63946;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #697586;
+    font-size: 17px;
+}
+
+
+/* ================================
+   PREDICTION FORM
+================================ */
+
+.prediction-card {
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    box-shadow: 0 20px 60px rgba(25, 40, 65, 0.08);
+
+    border: 1px solid #edf0f5;
+}
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: #263238;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 1px solid #dce2ea;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    background: #fafbfd;
+
+    transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #e63946;
+
+    background: white;
+
+    box-shadow: 0 0 0 4px rgba(230, 57, 70, 0.08);
+}
+
+.form-bottom {
+    margin-top: 35px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #edf0f5;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+.form-bottom p {
+    color: #788392;
+
+    font-size: 14px;
+}
+
+.predict-button {
+    border: none;
+
+    padding: 15px 30px;
+
+    background: #e63946;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.predict-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(230, 57, 70, 0.3);
+}
+
+
+/* ================================
+   METHODOLOGY
+================================ */
+
+.methodology {
+    background: #111827;
+
+    color: white;
+}
+
+.methodology .section-title p {
+    color: #aeb8c7;
+}
+
+.method-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.method-card {
+    padding: 28px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    transition: 0.35s;
+}
+
+.method-card:hover {
+    transform: translateY(-7px);
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-color: rgba(230, 57, 70, 0.5);
+}
+
+.method-card span {
+    display: inline-flex;
+
+    width: 42px;
+    height: 42px;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e63946;
+
+    font-weight: bold;
+
+    margin-bottom: 18px;
+}
+
+.method-card h3 {
+    margin-bottom: 8px;
+}
+
+.method-card p {
+    color: #aeb8c7;
+}
+
+
+/* ================================
+   ABOUT
+================================ */
+
+.about {
+    background: #ffffff;
+}
+
+.about-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.about-card {
+    padding: 35px;
+
+    background: #f8fafc;
+
+    border-radius: 18px;
+
+    border: 1px solid #edf0f5;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(25, 40, 65, 0.08);
+}
+
+.about-icon {
+    font-size: 45px;
+
+    margin-bottom: 18px;
+}
+
+.about-card h3 {
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: #697586;
+}
+
+
+/* ================================
+   HEART HEALTH TIPS
+================================ */
+
+.tips {
+    padding: 80px 8%;
+
+    background: #fff0f1;
+}
+
+.tips-content {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.tips h2 {
+    font-size: 40px;
+
+    line-height: 1.2;
+}
+
+.tips-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.tips-list p {
+    padding: 13px 18px;
+
+    background: white;
+
+    border-radius: 9px;
+
+    box-shadow: 0 5px 15px rgba(30, 30, 30, 0.04);
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    padding: 30px 8%;
+
+    background: #0b1120;
+
+    color: #b9c1ce;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+footer strong {
+    color: white;
+
+    font-size: 18px;
+}
+
+footer strong:first-letter {
+    color: #e63946;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes heartbeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.12);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.10);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+@keyframes pulseCircle {
+
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.7);
+        opacity: 0;
+    }
+}
+
+
+@keyframes ecgMove {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 120px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .heart-area {
+        width: 100%;
+
+        height: 300px;
+    }
+
+    .big-heart {
+        font-size: 150px;
+    }
+
+    .method-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .prediction-card {
+        padding: 22px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-bottom {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .predict-button {
+        width: 100%;
+    }
+
+    .tips h2 {
+        font-size: 32px;
+    }
+
+    footer {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+}
+/* ================================
+   RESULT PAGE
+================================ */
+
+.result-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 20%, #ffe7ea, transparent 35%),
+        #f7f9fc;
+}
+
+
+/* ================================
+   RESULT CONTAINER
+================================ */
+
+.result-container {
+    min-height: calc(100vh - 130px);
+
+    padding: 120px 8% 70px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/* ================================
+   RESULT CARD
+================================ */
+
+.result-card {
+    width: 100%;
+    max-width: 850px;
+
+    padding: 55px 45px;
+
+    text-align: center;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 25px 70px rgba(25, 40, 65, 0.12);
+
+    border: 1px solid #edf0f5;
+
+    animation: resultAppear 0.8s ease;
+}
+
+
+.result-card h1 {
+    font-size: 42px;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================================
+   RESULT HEART
+================================ */
+
+.result-heart {
+    font-size: 90px;
+
+    color: #e63946;
+
+    margin-bottom: 15px;
+
+    animation: heartbeat 1.2s infinite;
+}
+
+
+/* ================================
+   WARNING RESULT
+================================ */
+
+.result-warning {
+    padding: 30px;
+
+    border-radius: 18px;
+
+    background: #fff1f1;
+
+    border: 1px solid #ffd5d8;
+
+    animation: warningPulse 2s infinite;
+}
+
+.result-warning .result-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e63946;
+
+    color: white;
+
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+.result-warning h2 {
+    color: #c62828;
+
+    font-size: 27px;
+
+    margin-bottom: 10px;
+}
+
+
+.result-warning p {
+    color: #6b4b4b;
+}
+
+
+/* ================================
+   SUCCESS RESULT
+================================ */
+
+.result-success {
+    padding: 30px;
+
+    border-radius: 18px;
+
+    background: #effbf3;
+
+    border: 1px solid #ccefd7;
+
+    animation: successPulse 2s infinite;
+}
+
+
+.result-success .result-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #2e9d5b;
+
+    color: white;
+
+    font-size: 32px;
+    font-weight: bold;
+}
+
+
+.result-success h2 {
+    color: #207a45;
+
+    font-size: 27px;
+
+    margin-bottom: 10px;
+}
+
+
+.result-success p {
+    color: #496453;
+}
+
+
+/* ================================
+   MEDICAL ADVICE
+================================ */
+
+.advice {
+    margin-top: 25px;
+
+    padding: 22px;
+
+    border-radius: 14px;
+
+    text-align: left;
+}
+
+
+.advice h3 {
+    margin-bottom: 7px;
+}
+
+
+.advice p {
+    font-size: 15px;
+}
+
+
+/* Warning advice */
+
+.warning-advice {
+    background: #fff8e8;
+
+    border-left: 5px solid #f0a500;
+}
+
+
+/* Success advice */
+
+.success-advice {
+    background: #f2f9ff;
+
+    border-left: 5px solid #4285f4;
+}
+
+
+/* ================================
+   RESULT BUTTON
+================================ */
+
+.result-button {
+    margin-top: 30px;
+}
+
+
+/* ================================
+   RESULT ANIMATIONS
+================================ */
+
+@keyframes resultAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(35px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+@keyframes warningPulse {
+
+    0% {
+        box-shadow: 0 0 0 0 rgba(230, 57, 70, 0.08);
+    }
+
+    50% {
+        box-shadow: 0 0 0 12px rgba(230, 57, 70, 0.04);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(230, 57, 70, 0);
+    }
+}
+
+
+@keyframes successPulse {
+
+    0% {
+        box-shadow: 0 0 0 0 rgba(46, 157, 91, 0.08);
+    }
+
+    50% {
+        box-shadow: 0 0 0 12px rgba(46, 157, 91, 0.04);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(46, 157, 91, 0);
+    }
+}
+
+
+/* ================================
+   RESULT RESPONSIVE
+================================ */
+
+@media (max-width: 650px) {
+
+    .result-container {
+        padding: 110px 5% 50px;
+    }
+
+    .result-card {
+        padding: 40px 20px;
+    }
+
+    .result-card h1 {
+        font-size: 32px;
+    }
+
+    .result-warning h2,
+    .result-success h2 {
+        font-size: 22px;
+    }
+
+    .result-heart {
+        font-size: 70px;
+    }
+
+}
+/* =========================================
+   HEARTAI ATTRACTIVE ANIMATIONS
+   ========================================= */
+
+/* Hero entrance animation */
+.hero-content {
+    animation: heroFadeIn 1.2s ease forwards;
+}
+
+@keyframes heroFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Heart floating animation */
+.heart-container {
+    animation: heartFloat 4s ease-in-out infinite;
+}
+
+@keyframes heartFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+
+/* Heart pulse */
+.heart-pulse {
+    animation: heartBeat 1.2s ease-in-out infinite;
+    text-shadow:
+        0 0 10px rgba(255, 0, 70, 0.5),
+        0 0 25px rgba(255, 0, 70, 0.4),
+        0 0 45px rgba(255, 0, 70, 0.3);
+}
+
+@keyframes heartBeat {
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.15);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.12);
+    }
+
+    60%,
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* ECG animation */
+.ecg-line {
+    animation: ecgMove 2s linear infinite;
+}
+
+@keyframes ecgMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-35px);
+    }
+}
+
+
+/* Navbar link animation */
+.nav-links a {
+    position: relative;
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+    transform: translateY(-3px);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* Button animation */
+.main-button {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.main-button:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Button shine effect */
+.main-button {
+    position: relative;
+    overflow: hidden;
+}
+
+.main-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    transform: skewX(-25deg);
+    transition: left 0.6s ease;
+}
+
+.main-button:hover::before {
+    left: 140%;
+}
+
+
+/* Footer animation */
+footer {
+    animation: footerFade 1.5s ease;
+}
+
+@keyframes footerFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+/* =========================================================
+   HEARTAI - NEW NEON HOME PAGE DESIGN
+   ========================================================= */
+
+.home-page {
+    margin: 0;
+    padding: 0;
+    background: #f7f9ff;
+    color: #ffffff;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.home-page .navbar {
+    position: relative;
+    z-index: 100;
+    height: 70px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(5, 12, 52, 0.92);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+    box-sizing: border-box;
+}
+
+
+.home-page .logo {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+
+.home-page .logo-heart {
+    display: inline-block;
+    margin-right: 8px;
+    color: #ff3f75;
+
+    animation: logoBeat 1.2s ease-in-out infinite;
+
+    text-shadow:
+        0 0 10px rgba(255, 45, 100, 0.8),
+        0 0 25px rgba(255, 45, 100, 0.5);
+}
+
+
+.home-page .logo span:last-child {
+    color: #ff477b;
+}
+
+
+@keyframes logoBeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.15);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.1);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+}
+
+
+/* Navigation links */
+
+.home-page .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+
+
+.home-page .nav-links a {
+    position: relative;
+
+    color: #e9ecff;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    padding: 24px 0;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.home-page .nav-links a:hover {
+    color: #ff4d83;
+    transform: translateY(-2px);
+}
+
+
+.home-page .nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 10px;
+
+    width: 0;
+    height: 2px;
+
+    background: #ff477b;
+
+    box-shadow:
+        0 0 8px #ff477b;
+
+    transition: width 0.3s ease;
+}
+
+
+.home-page .nav-links a:hover::after,
+.home-page .nav-links a.active::after {
+    width: 100%;
+}
+
+
+.home-page .nav-links a.active {
+    color: #ff477b;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.home-page .hero {
+    position: relative;
+
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 8% 120px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            rgba(91, 47, 170, 0.45),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 20% 30%,
+            rgba(23, 74, 170, 0.35),
+            transparent 32%
+        ),
+        linear-gradient(
+            120deg,
+            #06123f 0%,
+            #080f3b 45%,
+            #180c48 100%
+        );
+}
+
+
+/* Background glow */
+
+.home-page .hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 600px;
+    height: 600px;
+
+    right: -180px;
+    top: -160px;
+
+    border-radius: 50%;
+
+    background: rgba(115, 46, 202, 0.25);
+
+    filter: blur(100px);
+
+    animation: backgroundGlow 6s ease-in-out infinite;
+}
+
+
+@keyframes backgroundGlow {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   PARTICLES
+   ========================================================= */
+
+.home-page .particles {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+}
+
+
+.home-page .particles span {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #ff4d9a;
+
+    box-shadow:
+        0 0 8px #ff4d9a,
+        0 0 18px #ff4d9a;
+
+    animation: particleFloat 5s ease-in-out infinite;
+}
+
+
+.home-page .particles span:nth-child(1) {
+    left: 48%;
+    top: 20%;
+    animation-delay: 0s;
+}
+
+
+.home-page .particles span:nth-child(2) {
+    left: 57%;
+    top: 12%;
+    animation-delay: 1s;
+}
+
+
+.home-page .particles span:nth-child(3) {
+    left: 65%;
+    top: 35%;
+    animation-delay: 2s;
+}
+
+
+.home-page .particles span:nth-child(4) {
+    left: 74%;
+    top: 22%;
+    animation-delay: 1.5s;
+}
+
+
+.home-page .particles span:nth-child(5) {
+    left: 84%;
+    top: 45%;
+    animation-delay: 3s;
+}
+
+
+.home-page .particles span:nth-child(6) {
+    left: 54%;
+    top: 65%;
+    animation-delay: 2.5s;
+}
+
+
+.home-page .particles span:nth-child(7) {
+    left: 91%;
+    top: 30%;
+    animation-delay: 1s;
+}
+
+
+.home-page .particles span:nth-child(8) {
+    left: 44%;
+    top: 52%;
+    animation-delay: 3.5s;
+}
+
+
+@keyframes particleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: translateY(-30px);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   HERO CONTENT
+   ========================================================= */
+
+.home-page .hero-content {
+    position: relative;
+    z-index: 10;
+
+    width: 50%;
+    max-width: 650px;
+
+    animation: heroEntrance 1.2s ease forwards;
+}
+
+
+@keyframes heroEntrance {
+
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* AI badge */
+
+.home-page .ai-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid rgba(255, 72, 130, 0.7);
+
+    border-radius: 30px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    background: rgba(255, 50, 120, 0.08);
+
+    box-shadow:
+        0 0 15px rgba(255, 50, 120, 0.2),
+        inset 0 0 15px rgba(255, 50, 120, 0.05);
+
+    animation: badgeGlow 3s ease-in-out infinite;
+}
+
+
+.home-page .pulse-dot {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #ff4d83;
+
+    box-shadow:
+        0 0 8px #ff4d83,
+        0 0 18px #ff4d83;
+
+    animation: dotPulse 1.2s infinite;
+}
+
+
+@keyframes dotPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.6);
+    }
+}
+
+
+@keyframes badgeGlow {
+
+    0%,
+    100% {
+        box-shadow:
+            0 0 15px rgba(255, 50, 120, 0.2);
+    }
+
+    50% {
+        box-shadow:
+            0 0 28px rgba(255, 50, 120, 0.4);
+    }
+}
+
+
+/* Main heading */
+
+.home-page .hero h1 {
+    margin: 0 0 25px;
+
+    color: #ffffff;
+
+    font-size: clamp(48px, 5vw, 76px);
+
+    line-height: 1.05;
+
+    font-weight: 700;
+
+    letter-spacing: -2px;
+}
+
+
+.home-page .hero h1 strong {
+    display: block;
+
+    color: #ff477b;
+
+    background: linear-gradient(
+        90deg,
+        #ff477b,
+        #ff70a1,
+        #ff477b
+    );
+
+    background-size: 200% auto;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientText 4s linear infinite;
+}
+
+
+@keyframes gradientText {
+
+    from {
+        background-position: 0% center;
+    }
+
+    to {
+        background-position: 200% center;
+    }
+}
+
+
+/* Description */
+
+.home-page .hero p {
+    max-width: 590px;
+
+    margin: 0 0 35px;
+
+    color: #c7cce8;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   START PREDICTION BUTTON
+   ========================================================= */
+
+.home-page .main-button {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 17px 32px;
+
+    border-radius: 40px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    background: linear-gradient(
+        90deg,
+        #ff315e,
+        #ff4f91
+    );
+
+    box-shadow:
+        0 10px 30px rgba(255, 47, 100, 0.35),
+        0 0 25px rgba(255, 47, 100, 0.15);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.home-page .main-button:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 15px 40px rgba(255, 47, 100, 0.5),
+        0 0 35px rgba(255, 47, 100, 0.3);
+}
+
+
+.home-page .main-button span {
+    font-size: 24px;
+
+    transition: transform 0.3s ease;
+}
+
+
+.home-page .main-button:hover span {
+    transform: translateX(6px);
+}
+
+
+/* Button shine */
+
+.home-page .main-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 70%;
+    height: 100%;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    transform: skewX(-25deg);
+
+    animation: buttonShine 4s infinite;
+}
+
+
+@keyframes buttonShine {
+
+    0% {
+        left: -120%;
+    }
+
+    30%,
+    100% {
+        left: 140%;
+    }
+}
+
+
+/* =========================================================
+   HEART SCENE
+   ========================================================= */
+
+.home-page .heart-scene {
+    position: absolute;
+
+    right: 5%;
+    top: 50%;
+
+    width: 560px;
+    height: 560px;
+
+    transform: translateY(-50%);
+
+    z-index: 5;
+}
+
+
+/* Large glow */
+
+.home-page .heart-glow {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 250px;
+    height: 250px;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background: rgba(255, 30, 90, 0.35);
+
+    filter: blur(60px);
+
+    animation: heartGlow 2s ease-in-out infinite;
+}
+
+
+@keyframes heartGlow {
+
+    0%,
+    100% {
+        transform: translate(-50%, -50%) scale(0.85);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: translate(-50%, -50%) scale(1.2);
+        opacity: 1;
+    }
+}
+
+
+/* =========================================================
+   HEART
+   ========================================================= */
+
+.home-page .heart-wrapper {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    width: 210px;
+    height: 210px;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 20;
+
+    animation: heartFloat 4s ease-in-out infinite;
+}
+
+
+.home-page .heart-symbol {
+    font-size: 190px;
+
+    line-height: 1;
+
+    color: #ff3265;
+
+    background: linear-gradient(
+        145deg,
+        #ff174f,
+        #ff416c,
+        #ff82a6
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    filter:
+        drop-shadow(0 0 10px #ff315f)
+        drop-shadow(0 0 25px rgba(255, 30, 90, 0.9))
+        drop-shadow(0 0 55px rgba(255, 30, 90, 0.6));
+
+    animation: mainHeartBeat 1.15s ease-in-out infinite;
+}
+
+
+@keyframes mainHeartBeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    10% {
+        transform: scale(1.08);
+    }
+
+    20% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(1.13);
+    }
+
+    45% {
+        transform: scale(1);
+    }
+}
+
+
+@keyframes heartFloat {
+
+    0%,
+    100% {
+        transform: translate(-50%, -50%) translateY(0);
+    }
+
+    50% {
+        transform: translate(-50%, -50%) translateY(-15px);
+    }
+}
+
+
+/* =========================================================
+   ROTATING ORBITS
+   ========================================================= */
+
+.home-page .orbit {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%) rotate(-15deg);
+
+    pointer-events: none;
+}
+
+
+.home-page .orbit-one {
+    width: 300px;
+    height: 120px;
+
+    border: 2px solid rgba(255, 72, 170, 0.8);
+
+    box-shadow:
+        0 0 15px rgba(255, 72, 170, 0.4),
+        inset 0 0 15px rgba(255, 72, 170, 0.15);
+
+    animation: orbitRotateOne 7s linear infinite;
+}
+
+
+.home-page .orbit-two {
+    width: 350px;
+    height: 150px;
+
+    border: 2px solid rgba(79, 156, 255, 0.65);
+
+    box-shadow:
+        0 0 18px rgba(79, 156, 255, 0.3);
+
+    animation: orbitRotateTwo 9s linear infinite reverse;
+}
+
+
+.home-page .orbit-three {
+    width: 420px;
+    height: 180px;
+
+    border: 1px solid rgba(126, 95, 255, 0.4);
+
+    animation: orbitRotateThree 12s linear infinite;
+}
+
+
+@keyframes orbitRotateOne {
+
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+@keyframes orbitRotateTwo {
+
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+@keyframes orbitRotateThree {
+
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   ORBIT DOTS
+   ========================================================= */
+
+.home-page .orbit-dot {
+    position: absolute;
+
+    width: 11px;
+    height: 11px;
+
+    border-radius: 50%;
+
+    z-index: 15;
+
+    box-shadow:
+        0 0 10px currentColor,
+        0 0 25px currentColor;
+
+    animation: dotOrbit 4s linear infinite;
+}
+
+
+.home-page .dot-one {
+    left: 50px;
+    top: 220px;
+
+    color: #ff4f9a;
+
+    background: #ff4f9a;
+}
+
+
+.home-page .dot-two {
+    right: 60px;
+    top: 180px;
+
+    color: #49a7ff;
+
+    background: #49a7ff;
+
+    animation-duration: 6s;
+}
+
+
+.home-page .dot-three {
+    left: 160px;
+    bottom: 90px;
+
+    color: #a478ff;
+
+    background: #a478ff;
+
+    animation-duration: 5s;
+}
+
+
+@keyframes dotOrbit {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.7);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* =========================================================
+   ECG
+   ========================================================= */
+
+.home-page .ecg {
+    position: absolute;
+
+    left: -60px;
+    right: -60px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    height: 80px;
+
+    z-index: 10;
+
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+
+.home-page .ecg span {
+    display: block;
+
+    white-space: nowrap;
+
+    color: #ff4d8d;
+
+    font-family: monospace;
+
+    font-size: 48px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    text-shadow:
+        0 0 8px #ff3c7b,
+        0 0 20px #ff3c7b;
+
+    animation: ecgRunning 3s linear infinite;
+}
+
+
+@keyframes ecgRunning {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-220px);
+    }
+}
+
+
+/* =========================================================
+   FLOATING CARDS
+   ========================================================= */
+
+.home-page .floating-card {
+    position: absolute;
+
+    z-index: 30;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 18px;
+
+    min-width: 150px;
+
+    border: 1px solid rgba(135, 100, 255, 0.4);
+
+    border-radius: 18px;
+
+    background: rgba(20, 20, 75, 0.65);
+
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25),
+        0 0 20px rgba(105, 75, 255, 0.12);
+
+    animation: cardFloat 4s ease-in-out infinite;
+}
+
+
+.home-page .analysis-card {
+    left: 30px;
+    bottom: 100px;
+}
+
+
+.home-page .healthy-card {
+    right: 10px;
+    top: 60px;
+
+    animation-delay: 1.5s;
+}
+
+
+.home-page .card-icon {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #ff5b9b;
+
+    background: rgba(255, 65, 130, 0.12);
+
+    font-size: 20px;
+}
+
+
+.home-page .floating-card small {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #9298c7;
+
+    font-size: 11px;
+}
+
+
+.home-page .floating-card strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 12px;
+}
+
+
+@keyframes cardFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* =========================================================
+   HERO WAVE
+   ========================================================= */
+
+.home-page .hero-wave {
+    position: absolute;
+
+    left: -5%;
+    bottom: -100px;
+
+    width: 110%;
+    height: 170px;
+
+    border-radius: 50% 50% 0 0;
+
+    background: #f7f9ff;
+
+    z-index: 40;
+}
+
+
+/* Pink glowing line on wave */
+
+.home-page .hero-wave::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #ff3971,
+        #ff79b0,
+        #7a7cff,
+        #ff3971
+    );
+
+    box-shadow:
+        0 0 15px rgba(255, 55, 115, 0.7);
+}
+
+
+/* =========================================================
+   WHY IT MATTERS SECTION
+   ========================================================= */
+
+.home-page .why-section {
+    position: relative;
+
+    padding: 80px 8% 100px;
+
+    text-align: center;
+
+    background: #f7f9ff;
+
+    color: #13295c;
+}
+
+
+.home-page .section-badge {
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    margin-bottom: 18px;
+
+    border-radius: 25px;
+
+    color: #ed3e70;
+
+    background: #ffe9f0;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+}
+
+
+.home-page .why-section h2 {
+    margin: 0 0 15px;
+
+    color: #102858;
+
+    font-size: 42px;
+}
+
+
+.home-page .why-section > p {
+    max-width: 700px;
+
+    margin: 0 auto 45px;
+
+    color: #65749b;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* Feature cards */
+
+.home-page .feature-cards {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.home-page .feature-card {
+    padding: 30px 22px;
+
+    border-radius: 22px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 10px 35px rgba(25, 48, 100, 0.08);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.home-page .feature-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 20px 45px rgba(25, 48, 100, 0.14);
+}
+
+
+.home-page .feature-icon {
+    width: 58px;
+    height: 58px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #ef416f;
+
+    background: #ffe5ed;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+.home-page .feature-card h3 {
+    margin: 0 0 10px;
+
+    color: #13295c;
+
+    font-size: 19px;
+}
+
+
+.home-page .feature-card p {
+    margin: 0;
+
+    color: #73809e;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.home-page footer {
+    padding: 28px 8%;
+
+    background: #07143f;
+
+    color: #aab2d3;
+
+    text-align: center;
+}
+
+
+.home-page footer strong {
+    color: #ff477b;
+
+    font-size: 18px;
+}
+
+
+.home-page footer p {
+    margin: 8px 0 0;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .home-page .heart-scene {
+        right: -80px;
+
+        transform:
+            translateY(-50%)
+            scale(0.85);
+    }
+
+    .home-page .hero-content {
+        width: 55%;
+    }
+
+    .home-page .feature-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .home-page .navbar {
+        padding: 0 5%;
+    }
+
+    .home-page .nav-links {
+        gap: 15px;
+    }
+
+    .home-page .nav-links a {
+        font-size: 13px;
+    }
+
+    .home-page .hero {
+        min-height: 900px;
+
+        padding:
+            70px 7%
+            180px;
+
+        align-items: flex-start;
+    }
+
+    .home-page .hero-content {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .home-page .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-page .heart-scene {
+        position: absolute;
+
+        top: 610px;
+        left: 50%;
+        right: auto;
+
+        transform:
+            translateX(-50%)
+            scale(0.65);
+    }
+
+    .home-page .hero h1 {
+        font-size: 48px;
+    }
+
+    .home-page .feature-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .home-page .logo {
+        font-size: 21px;
+    }
+
+    .home-page .nav-links {
+        gap: 10px;
+    }
+
+    .home-page .nav-links a {
+        font-size: 11px;
+    }
+
+    .home-page .hero h1 {
+        font-size: 40px;
+    }
+
+    .home-page .hero p {
+        font-size: 15px;
+    }
+}
+/* =========================================================
+   HEARTAI - PREDICTION PAGE
+   ========================================================= */
+
+body.prediction-page {
+    margin: 0;
+    background:
+        radial-gradient(circle at 10% 20%,
+        rgba(71, 91, 190, 0.25),
+        transparent 30%),
+        radial-gradient(circle at 90% 70%,
+        rgba(255, 50, 120, 0.18),
+        transparent 30%),
+        linear-gradient(135deg, #07143f, #120b3d);
+
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+
+/* ---------------- NAVBAR ---------------- */
+
+.prediction-page .navbar {
+    position: relative;
+    z-index: 100;
+
+    height: 70px;
+
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(5, 12, 52, 0.92);
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.12);
+
+    box-sizing: border-box;
+}
+
+
+.prediction-page .logo {
+    color: #ffffff;
+}
+
+
+.prediction-page .nav-links {
+    display: flex;
+    gap: 42px;
+}
+
+
+.prediction-page .nav-links a {
+    position: relative;
+
+    color: #e5e8ff;
+
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.prediction-page .nav-links a:hover {
+    color: #ff4b83;
+    transform: translateY(-3px);
+}
+
+
+/* ---------------- MAIN ---------------- */
+
+.prediction-page main {
+    position: relative;
+
+    padding: 80px 7% 120px;
+
+    overflow: hidden;
+}
+
+
+/* Decorative glow */
+
+.prediction-page main::before {
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    top: 80px;
+    left: -200px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(73, 83, 220, 0.2);
+
+    filter: blur(100px);
+
+    animation:
+        predictionGlow 7s ease-in-out infinite;
+}
+
+
+@keyframes predictionGlow {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+
+/* ---------------- PAGE HEADER ---------------- */
+
+.prediction-page .page-header {
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+
+.prediction-page .page-header .section-number {
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    color: #ff5b8c;
+
+    background:
+        rgba(255, 70, 130, 0.1);
+
+    border:
+        1px solid rgba(255, 70, 130, 0.35);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+.prediction-page .page-header h1 {
+    margin: 20px 0 12px;
+
+    color: #ffffff;
+
+    font-size: clamp(38px, 5vw, 58px);
+
+    animation:
+        predictionTitle 1s ease forwards;
+}
+
+
+@keyframes predictionTitle {
+
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.prediction-page .page-header p {
+    color: #aeb6dc;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   FORM CARD
+   ========================================================= */
+
+.prediction-page .prediction-card {
+    position: relative;
+    z-index: 5;
+
+    max-width: 1050px;
+
+    margin: 0 auto;
+
+    padding: 45px;
+
+    border-radius: 28px;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.14);
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.35),
+        0 0 40px rgba(80, 70, 200, 0.12);
+
+    animation:
+        formEntrance 1s ease forwards;
+}
+
+
+@keyframes formEntrance {
+
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================================
+   FORM GRID
+   ========================================================= */
+
+.prediction-page .form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 24px;
+}
+
+
+.prediction-page .form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.prediction-page .form-group label {
+    color: #dfe3ff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.prediction-page .form-group input,
+.prediction-page .form-group select {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    box-sizing: border-box;
+
+    border-radius: 12px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.15);
+
+    outline: none;
+
+    color: #ffffff;
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    font-size: 15px;
+
+    transition:
+        border 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.prediction-page .form-group input:focus,
+.prediction-page .form-group select:focus {
+    border-color: #ff4b83;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 75, 131, 0.12),
+        0 0 20px rgba(255, 75, 131, 0.12);
+
+    transform: translateY(-2px);
+}
+
+
+/* Dropdown options */
+
+.prediction-page .form-group select option {
+    color: #111827;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS INSIDE FORM
+   ========================================================= */
+
+.prediction-page .form-section-title {
+    grid-column: 1 / -1;
+
+    margin-top: 12px;
+    margin-bottom: 2px;
+
+    padding-bottom: 10px;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.1);
+
+    color: #ff5b8d;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   PREDICT BUTTON
+   ========================================================= */
+
+.prediction-page .predict-button {
+    grid-column: 1 / -1;
+
+    margin-top: 20px;
+
+    padding: 17px 35px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff315e,
+            #ff4f91
+        );
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 35px rgba(255, 48, 105, 0.3);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.prediction-page .predict-button:hover {
+    transform:
+        translateY(-5px)
+        scale(1.02);
+
+    box-shadow:
+        0 18px 45px rgba(255, 48, 105, 0.5);
+}
+
+
+.prediction-page .predict-button:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================================================
+   FORM CARD SHINE
+   ========================================================= */
+
+.prediction-page .prediction-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 50%;
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #ff5b91,
+            transparent
+        );
+
+    animation:
+        cardShine 5s linear infinite;
+}
+
+
+@keyframes cardShine {
+
+    0% {
+        left: -100%;
+    }
+
+    40%,
+    100% {
+        left: 150%;
+    }
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.prediction-page footer {
+    padding: 28px 8%;
+
+    text-align: center;
+
+    background: #050e32;
+
+    color: #929bc4;
+}
+
+
+.prediction-page footer strong {
+    color: #ff4b82;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .prediction-page .prediction-card {
+        padding: 28px 20px;
+    }
+
+    .prediction-page .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .prediction-page .nav-links {
+        gap: 15px;
+    }
+
+    .prediction-page .nav-links a {
+        font-size: 13px;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .prediction-page .navbar {
+        padding: 0 5%;
+    }
+
+    .prediction-page .nav-links {
+        gap: 9px;
+    }
+
+    .prediction-page .nav-links a {
+        font-size: 11px;
+    }
+
+    .prediction-page main {
+        padding:
+            55px 5% 80px;
+    }
+
+    .prediction-page .page-header h1 {
+        font-size: 38px;
+    }
+}
+/* =========================================================
+   FINAL FIX - PREDICTION FORM LABELS
+   ========================================================= */
+
+body.prediction-page label,
+body.prediction-page .form-group label,
+body.prediction-page .prediction-card label {
+    color: #ffffff !important;
+    opacity: 1 !important;
+
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    visibility: visible !important;
+}
+
+
+/* Make all form text easy to read */
+
+body.prediction-page input,
+body.prediction-page select {
+    color: #17224d !important;
+    background-color: #ffffff !important;
+}
+
+
+/* Placeholder text */
+
+body.prediction-page input::placeholder {
+    color: #68718f !important;
+    opacity: 1 !important;
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HeartAI | About</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>♥</span> HeartAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/prediction">Prediction</a>
+            <a href="/methodology">Methodology</a>
+            <a href="/about">About</a>
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section class="page-section">
+
+            <div class="section-number">
+                ABOUT THE PROJECT
+            </div>
+
+            <h1>About HeartAI</h1>
+
+            <p class="section-intro">
+                HeartAI is a machine learning based heart
+                disease prediction project designed to analyze
+                health-related information and provide a
+                prediction.
+            </p>
+
+
+            <div class="about-grid">
+
+                <div class="about-card">
+
+                    <div class="about-icon">♥</div>
+
+                    <h2>Our Project</h2>
+
+                    <p>
+                        This project uses machine learning to
+                        study different health factors related
+                        to heart disease.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <div class="about-icon">AI</div>
+
+                    <h2>Machine Learning</h2>
+
+                    <p>
+                        A trained Random Forest model is used
+                        to make the heart disease prediction.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <div class="about-icon">⚕</div>
+
+                    <h2>Purpose</h2>
+
+                    <p>
+                        The project is developed for educational
+                        and research purposes to demonstrate the
+                        use of machine learning in healthcare.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div>
+            <strong>♥ HeartAI</strong>
+            <span> • Heart Disease Prediction Project</span>
+        </div>
+
+        <p>
+            For educational and research purposes only.
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

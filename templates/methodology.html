@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HeartAI | Methodology</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>♥</span> HeartAI
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/prediction">Prediction</a>
+            <a href="/methodology">Methodology</a>
+            <a href="/about">About</a>
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section class="page-section">
+
+            <div class="section-number">
+                METHODOLOGY
+            </div>
+
+            <h1>How HeartAI Works</h1>
+
+            <p class="section-intro">
+                HeartAI uses machine learning to analyze
+                health-related information and predict the
+                possibility of heart disease.
+            </p>
+
+
+            <div class="methodology-grid">
+
+                <div class="method-card">
+                    <div class="method-icon">01</div>
+
+                    <h2>Data Collection</h2>
+
+                    <p>
+                        A heart disease dataset containing
+                        different health-related attributes
+                        is used for the project.
+                    </p>
+                </div>
+
+
+                <div class="method-card">
+                    <div class="method-icon">02</div>
+
+                    <h2>Data Preprocessing</h2>
+
+                    <p>
+                        The collected data is cleaned and
+                        categorical values are converted into
+                        numerical values for machine learning.
+                    </p>
+                </div>
+
+
+                <div class="method-card">
+                    <div class="method-icon">03</div>
+
+                    <h2>Model Training</h2>
+
+                    <p>
+                        A Random Forest machine learning model
+                        is trained using the processed heart
+                        disease dataset.
+                    </p>
+                </div>
+
+
+                <div class="method-card">
+                    <div class="method-icon">04</div>
+
+                    <h2>Prediction</h2>
+
+                    <p>
+                        The user's health information is given
+                        to the trained model to generate a
+                        heart disease prediction.
+                    </p>
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div>
+            <strong>♥ HeartAI</strong>
+            <span> • Heart Disease Prediction Project</span>
+        </div>
+
+        <p>
+            For educational and research purposes only.
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

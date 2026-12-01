@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HeartAI | Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body class="result-page">
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>♥</span> HeartAI
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">Home</a>
+
+           <a href="/prediction">Prediction</a>
+<a href="/methodology">Methodology</a>
+<a href="/about">About</a>
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- RESULT SECTION -->
+
+    <main class="result-container">
+
+        <div class="result-card">
+
+
+            <!-- Animated Heart -->
+
+            <div class="result-heart">
+                ♥
+            </div>
+
+
+            <div class="section-number">
+                PREDICTION RESULT
+            </div>
+
+
+            <h1>
+                Heart Health Analysis
+            </h1>
+
+
+            <!-- Flask prediction -->
+
+            {% if prediction == "Heart Disease Detected" %}
+
+                <div class="result-warning">
+
+                    <div class="result-icon">
+                        ⚠
+                    </div>
+
+                    <h2>
+                        Person is having heart disease
+                    </h2>
+
+                    <p>
+                        The trained machine learning model
+                        has predicted a positive result for
+                        heart disease.
+                    </p>
+
+                </div>
+
+
+                <div class="advice warning-advice">
+
+                    <h3>
+                        ⚕ Medical Advice
+                    </h3>
+
+                    <p>
+                        Please consult a qualified healthcare
+                        professional for proper medical
+                        evaluation and guidance.
+                    </p>
+
+                </div>
+
+
+            {% else %}
+
+                <div class="result-success">
+
+                    <div class="result-icon">
+                        ✓
+                    </div>
+
+                    <h2>
+                        Person is not having heart disease
+                    </h2>
+
+                    <p>
+                        The trained machine learning model
+                        has predicted a negative result for
+                        heart disease.
+                    </p>
+
+                </div>
+
+
+                <div class="advice success-advice">
+
+                    <h3>
+                        ❤️ Heart Health Tips
+                    </h3>
+
+                    <p>
+                        Maintain a balanced diet, stay
+                        physically active, avoid smoking,
+                        monitor your health regularly and
+                        follow professional medical advice.
+                    </p>
+
+                </div>
+
+            {% endif %}
+
+
+            <!-- BUTTON -->
+
+            <a href="/prediction"
+   class="main-button result-button">
+    ← Check Another Person
+</a>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div>
+
+            <strong>♥ HeartAI</strong>
+
+            <span>
+                • Heart Disease Prediction Project
+            </span>
+
+        </div>
+
+        <p>
+            For educational and research purposes only.
+        </p>
+
+    </footer>
+
+
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>
